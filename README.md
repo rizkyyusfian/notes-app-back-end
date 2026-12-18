@@ -5,6 +5,10 @@ The API provides various endpoints to perform CRUD (Create, Read, Update, Delete
 This web service is a practice module from Dicoding.
 notes data is stored in-memory storage. no database is used in this web service.
 
+## Local quick start
+
+Use Node.js with npm. Run `npm ci`, then `node src/server.js`. Open http://localhost:5000/notes to list the notes. The API keeps notes only until the process stops. Use synthetic text and keep the demo local.
+
 ## API Structure
 
 1. **Add Note**
@@ -70,3 +74,7 @@ Contributions are welcome! If you find any issues or have suggestions for improv
 ## License
 
 This project is licensed under the [MIT License](LICENSE). You are free to use and modify the code as per the terms of the license.
+
+## Author
+
+Muhammad Rizky Yusfian Yusuf ([@rizkyyusfian](https://github.com/rizkyyusfian)). [MIT](LICENSE) covers original contributions only. Third-party assets, datasets and dependencies retain their own terms.
